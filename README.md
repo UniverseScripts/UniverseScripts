@@ -25,6 +25,20 @@ An AI agent built by team Develarper at the Sea × OpenAI Regional Codex Hackath
 <sub>Team of 4 — team lead and presenter: scope, demo script and pitch · October 2026 · Sea × OpenAI Regional Codex Hackathon – Vietnam · Python · FastAPI · SQLite · OpenAI GPT-Live-1 · GPT-6.1 Terra · GPT Transcribe · Next.js</sub><br>
 [Repository →](https://github.com/khanhtuongnakitomo/TeamDevelarper_Alodi_RegionalCodexHackathon) · [Demo →](https://alodi-ai-system.vercel.app/demo)
 
+### Diola — turning product samples into buyers
+
+Pyrium's entry to Nestlé Vietnam's AI Reinvention programme. A labelled chat turns each trialist's replies into scored fields, applied automatically only at ≥ 0.85 confidence; a next-best-action policy picks the offer, timing and channel behind a law gate, and a never-contacted holdout counts the buyers the outreach added.
+
+<sub>Team of 3 — project manager; developed the web app, live demo and deployment · November 2026 · Nestlé Vietnam AI Reinvention programme (BeyondPilot) · Python · FastAPI · SQLite · OpenAI · Next.js · Vercel · Render</sub><br>
+[Demo →](https://diola-nestle.vercel.app) · [Film (simulated data) →](https://youtu.be/E2G3JO5fNEo)
+
+### Weat — a week of meals planned to a budget
+
+An AI grocery assistant built for the MoMo Tech Contest 2026. It plans a week of meals for a budget and household, prices the basket at nearby supermarkets with every price linked to its source, and leaves the decisions to code: the budget and allergies are checked by rules, and a list with no store price never counts as within budget.
+
+<sub>Team of 3 — engineering: budget rules, store search, price sources, voice draft and CI · November – December 2026 · MoMo Tech Contest 2026 · TypeScript · React · Hono · OpenAI</sub><br>
+[Site →](https://weat-ten.vercel.app)
+
 ### Develarper — LLM task router
 
 A two-tier router built by team Develarper for the AMD Developer Hackathon (Act II). A local Qwen 2.5 3B model scores each task's difficulty; hard tasks go to a cloud model on Fireworks and easy ones stay local.
