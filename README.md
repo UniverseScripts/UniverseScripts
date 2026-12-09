@@ -23,7 +23,7 @@ An AI agent built by team Develarper at the Sea × OpenAI Regional Codex Hackath
 - **3rd Place** — USD 5,000 in OpenAI API credits (shared team pool) and 1 year of ChatGPT Pro (the USD 200/month plan) per member.
 
 <sub>Team of 4 — team lead and presenter: scope, demo script and pitch · October 2026 · Sea × OpenAI Regional Codex Hackathon – Vietnam · Python · FastAPI · SQLite · OpenAI GPT-Live-1 · GPT-6.1 Terra · GPT Transcribe · Next.js</sub><br>
-[Repository →](https://github.com/khanhtuongnakitomo/TeamDevelarper_Alodi_RegionalCodexHackathon) · [Demo →](https://alodi-ai-system.vercel.app/demo)
+[Repository →](https://github.com/BennedictQuanTon/Alodi-Regional-Codex-Hackathon-2026) · [Demo →](https://alodi-ai-system.vercel.app/demo)
 
 ### Diola — turning product samples into buyers
 
