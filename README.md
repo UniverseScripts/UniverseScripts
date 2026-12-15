@@ -8,7 +8,7 @@
 
 **Backend and AI-infrastructure engineering** — routing, retrieval, and gating expensive compute behind cheap fast paths.
 
-Bachelor of Artificial Intelligence, University of Technology Sydney (expected 2028, GPA 3.7/4.0) · Backend AI Engineer — Internship (Remote) at FlyRank AI, July – September 2026 · Co-founder of [Pyrium](https://pyrium-private-ai.vercel.app), a three-person brand in development, not incorporated · Ho Chi Minh City
+Bachelor of Artificial Intelligence, University of Technology Sydney (expected 2028, GPA 3.7/4.0) · Backend AI Engineer — Internship (Remote) at FlyRank AI, July – September 2026 · Co-founder of [Pyrium](https://pyriumai.vercel.app), a three-person brand in development, not incorporated · Ho Chi Minh City
 
 The thread through my projects: put a cheap, fast decision in front of an expensive, slow one. In **Pulsemind** (team), an XGBoost classifier scores each ICU reading in about 43 ms, including its TreeSHAP explanation, and only anomalies go on to an LLM call. In **Develarper** (team of four), a local Qwen 2.5 3B model reads each task's difficulty and routes it before a cloud API is touched.
 
